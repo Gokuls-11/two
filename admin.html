@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title> Event Mangement </title>
+
+
+</head>
+<body onLoad="loading()">
+<hr>
+<center> Admin Dashboard </center>
+
+<input id="add" type="text" placeholder="Enter event to add">
+<button onclick="call()" style="background-color: chocolate;">add</button>
+<hr>
+<button onclick="e1()" style="background-color: rgb(0, 204, 255);"> Saraal </button>
+<pr id="e1"></pr>
+
+<hr>
+<button onclick="e2()" style="background-color: rgb(127, 59, 253);"> Invente </button>
+<pr id="e2"></pr>
+
+<hr>
+<button onclick="e3()" style="background-color: rgb(252, 196, 14);"> Instincs </button>
+<pr id="e3"></pr>
+
+<hr>
+<button onclick="e4()" style="background-color: rgb(252, 49, 198);"> Tamil thiruvela </button>
+<pr id="e4"></pr>
+
+
+<hr>
+<button id="bt5" onclick="e5()"></button>
+<pr id="e5"></pr>
+</body>
+
+<hr>
+<button id="bt6" onclick="e5()"></button>
+<pr id="e6"></pr>
+</body>
+
+
+</body>
+<script>
+    function loading()
+    {
+        let oc=localStorage.getItem("oc")
+        document.getElementById("e1").innerText="Booked seats = "+oc+" "
+
+        let tc=localStorage.getItem("tc")
+        document.getElementById("e2").innerText="Booked seats = "+tc+" "
+
+        let thc=localStorage.getItem("thc")
+        document.getElementById("e3").innerText="Booked seats = "+thc+" "
+
+        let fc=localStorage.getItem("fc")
+        document.getElementById("e4").innerText="Booked seats = "+fc+" "
+
+        let fic=localStorage.getItem("fi")
+        document.getElementById("e5").innerText="Booked seats = "+fi+" "
+
+        let sic=localStorage.getItem("si")
+        document.getElementById("e6").innerText="Booked seats = "+si+" "
+
+    }
+    function call(){
+        let b1=document.getElementById("add").value;
+        localStorage.setItem("b1",b1);
+    }
+
+</script>
+
+
+</html>

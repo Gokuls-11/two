@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+            <title>Login</title>
+
+    </head>
+    <body>
+        <center>
+        <br> <br> <br>
+        <h1>Login</h1>
+         <br> <br> <br>
+         <hr>
+         <br> <br> <br>
+        <label for="name">Enter name       :   </label>
+        <input id="name" type="text" placeholder="Enter name">
+         <br> <br> <br> 
+        <label for="password">Enter pin : </label>
+         <input id="password" type="text" placeholder="Enter password">
+         <br> <br> <br>
+         <button onclick="admin()" style="background-color: rgb(55, 236, 67);"> Admin </button>
+         <button onclick="user()" style="background-color: rgb(55, 236, 67);"> User </button>
+         <p id="status">hi lets Go!</p>
+        <hr>
+        </center>
+
+    </body>
+    <script>
+        let attempts=0;
+        let lock=0;
+        let adminflag=0
+        let userflag=0;
+        function admin()
+        {
+            adminflag=1;
+            call();
+        }
+        function user()
+        {
+            userflag=1;
+            call();
+        }
+        function call(){
+            let name=document.getElementById("name").value;
+            let pin = document.getElementById("password").value;
+            if(name == "ram" && pin == "1234" && lock == 0){
+                
+                document.getElementById("status").innerText="correct";
+                
+
+                if(adminflag == 1)
+                {
+                window.location.href = "admin.html"
+                }
+                else if(userflag == 1)
+                {
+                    window.location.href = "user.html"
+                }
+            }
+            else{
+                attempts+=1;
+                if(attempts >= 3){
+                    lock=1;
+                    document.getElementById("status").innerText="Locked";
+
+                }
+                else{
+                document.getElementById("status").innerText="Invalid credientials";
+                }
+            }
+        }
+    </script>
+
+</html>

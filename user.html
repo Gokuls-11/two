@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title> Event Mangement </title>
+
+
+</head>
+<body onLoad="bload()">
+<hr>
+<center> Events Dashboard </center>
+
+
+<hr>
+<button onclick="e1()" style="background-color: rgb(0, 204, 255);"> Saraal </button>
+<pr id="e1"></pr>
+
+<hr>
+<button onclick="e2()" style="background-color: rgb(127, 59, 253);"> Invente </button>
+<pr id="e2"></pr>
+
+<hr>
+<button onclick="e3()" style="background-color: rgb(252, 196, 14);"> Instincs </button>
+<pr id="e3"></pr>
+
+<hr>
+<button onclick="e4()" style="background-color: rgb(252, 49, 198);"> Tamil thiruvela </button>
+<pr id="e4"></pr>
+</body>
+
+<hr>
+<button id="bt5" onclick="e5()"></button>
+<pr id="e5"></pr>
+</body>
+
+<hr>
+<button id="bt6" onclick="e5()"></button>
+<pr id="e6"></pr>
+</body>
+
+<script>
+
+    let oc=0;
+    let tc=0;
+    let thc=0;
+    let fc=0;
+    let fi=0;
+    let si=0;
+
+
+    function e1(){
+        oc+=1
+        document.getElementById("e1").innerText="Booked seats = "+oc+" ";
+        localStorage.setItem("oc",oc);
+    }
+    function e2(){
+        tc+=1
+        document.getElementById("e2").innerText="Booked seats = "+tc+" ";
+        localStorage.setItem("tc",tc);
+    }
+    function e3(){
+        thc+=1
+        document.getElementById("e3").innerText="Booked seats = "+thc+" ";
+        localStorage.setItem("thc",thc);
+    }
+    function e4(){
+        fc+=1
+        document.getElementById("e4").innerText="Booked seats = "+fc+" ";
+        localStorage.setItem("fc",fc);
+    }
+
+    function e5(){
+        fi+=1
+        document.getElementById("e5").innerText="Booked seats = "+fi+" ";
+        localStorage.setItem("fi",fi);
+    }
+
+    function e6(){
+        si+=1
+        document.getElementById("e6").innerText="Booked seats = "+si+" ";
+        localStorage.setItem("si",si);
+    }
+
+    function bload()
+    {
+
+        let b1text=localStorage.getItem("b1");
+        document.getElementById("bt5").innerText=b1text;
+        
+
+        let b2text=localStorage.getItem("b2");
+        document.getElementById("bt6").innerText=b2text;
+    }
+
+</script>
+
+
+
+
+</html>
